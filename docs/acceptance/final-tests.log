@@ -1,0 +1,590 @@
+﻿Internal ctest changing into directory: D:/MyData/pixpin-prd/qtshot/build
+UpdateCTestConfiguration  from :D:/MyData/pixpin-prd/qtshot/build/DartConfiguration.tcl
+Parse Config file:D:/MyData/pixpin-prd/qtshot/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :D:/MyData/pixpin-prd/qtshot/build/DartConfiguration.tcl
+Parse Config file:D:/MyData/pixpin-prd/qtshot/build/DartConfiguration.tcl
+Test project D:/MyData/pixpin-prd/qtshot/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: tst_hotkeys
+
+1: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_hotkeys.exe
+1: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/a_platform
+1: Environment variables: 
+1:  QT_QPA_PLATFORM=offscreen
+1: Test timeout computed to be: 180
+1: ********* Start testing of HotkeyMappingTest *********
+1: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+1: PASS   : HotkeyMappingTest::initTestCase()
+1: PASS   : HotkeyMappingTest::actionNames()
+1: PASS   : HotkeyMappingTest::sequenceParsing(ctrl+1)
+1: PASS   : HotkeyMappingTest::sequenceParsing(ctrl+shift+F12)
+1: PASS   : HotkeyMappingTest::sequenceParsing(alt+F4)
+1: PASS   : HotkeyMappingTest::sequenceParsing(ctrl+alt+win+Z)
+1: PASS   : HotkeyMappingTest::sequenceParsing(shift+Equals)
+1: PASS   : HotkeyMappingTest::sequenceParsing(ctrl+comma)
+1: PASS   : HotkeyMappingTest::sequenceParsing(alt+PageDown)
+1: PASS   : HotkeyMappingTest::sequenceParsing(ctrl+Esc)
+1: PASS   : HotkeyMappingTest::sequenceParsing(meta+3)
+1: PASS   : HotkeyMappingTest::sequenceParsing(empty)
+1: PASS   : HotkeyMappingTest::sequenceParsing(no-modifier)
+1: PASS   : HotkeyMappingTest::sequenceParsing(multi-stroke)
+1: PASS   : HotkeyMappingTest::sequenceParsing(only-modifier)
+1: PASS   : HotkeyMappingTest::sequenceParsing(unsupported-key)
+1: PASS   : HotkeyMappingTest::chordText()
+1: PASS   : HotkeyMappingTest::sequenceSetValidation()
+1: PASS   : HotkeyMappingTest::duplicateSequencesRejected()
+1: PASS   : HotkeyMappingTest::cleanupTestCase()
+1: Totals: 20 passed, 0 failed, 0 skipped, 0 blacklisted, 3ms
+1: ********* Finished testing of HotkeyMappingTest *********
+1: ********* Start testing of HotkeyRegistryTest *********
+1: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+1: PASS   : HotkeyRegistryTest::initTestCase()
+1: PASS   : HotkeyRegistryTest::initialState()
+1: PASS   : HotkeyRegistryTest::registerThree()
+1: PASS   : HotkeyRegistryTest::inputValidation()
+1: PASS   : HotkeyRegistryTest::rollbackOnRegistrationFailure()
+1: PASS   : HotkeyRegistryTest::swapReusesIdsWithoutReregistering()
+1: PASS   : HotkeyRegistryTest::failedSwapKeepsOldBindings()
+1: PASS   : HotkeyRegistryTest::partialOverlap()
+1: PASS   : HotkeyRegistryTest::suspendAndResume()
+1: PASS   : HotkeyRegistryTest::resumeFailureIsPartialAndReported()
+1: PASS   : HotkeyRegistryTest::destructorUnregisters()
+1: PASS   : HotkeyRegistryTest::repeatedRebindsKeepIdsUnique()
+1: PASS   : HotkeyRegistryTest::cleanupTestCase()
+1: Totals: 13 passed, 0 failed, 0 skipped, 0 blacklisted, 3ms
+1: ********* Finished testing of HotkeyRegistryTest *********
+1: ********* Start testing of GlobalHotkeyServiceTest *********
+1: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+1: PASS   : GlobalHotkeyServiceTest::initTestCase()
+1: PASS   : GlobalHotkeyServiceTest::validateHelpers()
+1: PASS   : GlobalHotkeyServiceTest::registerAndActivateThroughNativeFilter()
+1: PASS   : GlobalHotkeyServiceTest::invalidInputLeavesPreviousBindings()
+1: PASS   : GlobalHotkeyServiceTest::rollbackKeepsPreviousBindingsActive()
+1: PASS   : GlobalHotkeyServiceTest::suspendAndResumeEmitsRegistrationFailed()
+1: PASS   : GlobalHotkeyServiceTest::setWhileSuspendedTakesEffectOnResume()
+1: PASS   : GlobalHotkeyServiceTest::destructorUnregistersAndRemovesFilter()
+1: PASS   : GlobalHotkeyServiceTest::cleanupTestCase()
+1: Totals: 9 passed, 0 failed, 0 skipped, 0 blacklisted, 2ms
+1: ********* Finished testing of GlobalHotkeyServiceTest *********
+1/7 Test #1: tst_hotkeys ......................   Passed    0.06 sec
+test 2
+    Start 2: tst_mapping
+
+2: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_mapping.exe
+2: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/a_platform
+2: Environment variables: 
+2:  QT_QPA_PLATFORM=offscreen
+2: Test timeout computed to be: 180
+2: ********* Start testing of DpiMapperTest *********
+2: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+2: PASS   : DpiMapperTest::initTestCase()
+2: PASS   : DpiMapperTest::computeScales(100%)
+2: PASS   : DpiMapperTest::computeScales(125%)
+2: PASS   : DpiMapperTest::computeScales(150%)
+2: PASS   : DpiMapperTest::computeScales(200%)
+2: PASS   : DpiMapperTest::computeScales(250%-negative-origin)
+2: PASS   : DpiMapperTest::computeScales(empty-logical)
+2: PASS   : DpiMapperTest::computeScales(empty-physical)
+2: PASS   : DpiMapperTest::identityOnPrimary()
+2: PASS   : DpiMapperTest::rightMonitorAt200()
+2: PASS   : DpiMapperTest::leftMonitorWithNegativeOrigins()
+2: PASS   : DpiMapperTest::roundTripPoints()
+2: PASS   : DpiMapperTest::globalToLocalPixelsDoesNotClamp()
+2: PASS   : DpiMapperTest::localPixelsToVirtualPhysical()
+2: PASS   : DpiMapperTest::physicalRectToGlobalLogical()
+2: PASS   : DpiMapperTest::intersectWithMonitorLogical()
+2: PASS   : DpiMapperTest::windowRectToTargetLogical()
+2: PASS   : DpiMapperTest::fractional150Percent()
+2: PASS   : DpiMapperTest::cleanupTestCase()
+2: Totals: 19 passed, 0 failed, 0 skipped, 0 blacklisted, 3ms
+2: ********* Finished testing of DpiMapperTest *********
+2: ********* Start testing of CaptureErrorTest *********
+2: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+2: PASS   : CaptureErrorTest::initTestCase()
+2: PASS   : CaptureErrorTest::knownWin32Errors()
+2: PASS   : CaptureErrorTest::unknownWin32Error()
+2: PASS   : CaptureErrorTest::emptyRectIsRejectedWithoutDesktopAccess()
+2: PASS   : CaptureErrorTest::nullImageBufferIsRejected()
+2: PASS   : CaptureErrorTest::cleanupTestCase()
+2: Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 2ms
+2: ********* Finished testing of CaptureErrorTest *********
+2: ********* Start testing of AutoStartHelperTest *********
+2: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+2: PASS   : AutoStartHelperTest::initTestCase()
+2: PASS   : AutoStartHelperTest::registryLocation()
+2: PASS   : AutoStartHelperTest::commandForExecutable()
+2: PASS   : AutoStartHelperTest::commandMatchesExecutable()
+2: PASS   : AutoStartHelperTest::cleanupTestCase()
+2: Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+2: ********* Finished testing of AutoStartHelperTest *********
+2: ********* Start testing of ClipboardPixelsEqualTest *********
+2: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+2: PASS   : ClipboardPixelsEqualTest::initTestCase()
+2: PASS   : ClipboardPixelsEqualTest::sameOpaquePixelsDifferentFormat()
+2: PASS   : ClipboardPixelsEqualTest::differentSizeOrContent()
+2: PASS   : ClipboardPixelsEqualTest::alphaMatters()
+2: PASS   : ClipboardPixelsEqualTest::nullImages()
+2: PASS   : ClipboardPixelsEqualTest::devicePixelRatioIsIgnored()
+2: PASS   : ClipboardPixelsEqualTest::cleanupTestCase()
+2: Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+2: ********* Finished testing of ClipboardPixelsEqualTest *********
+2/7 Test #2: tst_mapping ......................   Passed    0.06 sec
+test 3
+    Start 3: tst_winservices
+
+3: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_winservices.exe
+3: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/a_platform
+3: Environment variables: 
+3:  QT_QPA_PLATFORM=offscreen
+3: Test timeout computed to be: 180
+3: ********* Start testing of WinServicesTest *********
+3: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+3: PASS   : WinServicesTest::initTestCase()
+3: PASS   : WinServicesTest::clipboardHasImageReflectsBackend()
+3: PASS   : WinServicesTest::clipboardReadNoImage()
+3: PASS   : WinServicesTest::clipboardReadSuccessPreservesImage()
+3: PASS   : WinServicesTest::clipboardReadBackendFailure()
+3: PASS   : WinServicesTest::clipboardReadFallbackMessage()
+3: PASS   : WinServicesTest::clipboardReadNullBuffer()
+3: PASS   : WinServicesTest::clipboardWriteSuccessRoundTrips()
+3: PASS   : WinServicesTest::clipboardWriteEmptyImageRejected()
+3: PASS   : WinServicesTest::clipboardWriteBackendFailure()
+3: PASS   : WinServicesTest::clipboardWriteFallbackMessage()
+3: PASS   : WinServicesTest::clipboardWriteReadbackFailure()
+3: PASS   : WinServicesTest::clipboardWriteReadbackMismatch()
+3: PASS   : WinServicesTest::clipboardNullBackendFailsGracefully()
+3: PASS   : WinServicesTest::monitorInvariants()
+3: PASS   : WinServicesTest::monitorForPoint()
+3: PASS   : WinServicesTest::captureUnknownMonitorRejected()
+3: PASS   : WinServicesTest::captureSuccessFillsFrame()
+3: PASS   : WinServicesTest::captureFailureResetsFrame()
+3: PASS   : WinServicesTest::captureSizeMismatchRejected()
+3: PASS   : WinServicesTest::captureConvertsToRgb32()
+3: PASS   : WinServicesTest::captureNullFrameRejected()
+3: PASS   : WinServicesTest::refreshWithoutChangeDoesNotEmit()
+3: PASS   : WinServicesTest::displayChangeNativeEventIsPassedThrough()
+3: PASS   : WinServicesTest::enumeratorUnknownMonitorIsEmpty()
+3: PASS   : WinServicesTest::enumeratorCandidatesAreValidAndClipped()
+3: PASS   : WinServicesTest::cleanupTestCase()
+3: Totals: 27 passed, 0 failed, 0 skipped, 0 blacklisted, 9ms
+3: ********* Finished testing of WinServicesTest *********
+3/7 Test #3: tst_winservices ..................   Passed    0.06 sec
+test 4
+    Start 4: tst_noapp
+
+4: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_noapp.exe
+4: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/a_platform
+4: Test timeout computed to be: 60
+4: tst_noapp: all checks passed
+4/7 Test #4: tst_noapp ........................   Passed    0.03 sec
+test 5
+    Start 5: tst_canvas
+
+5: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_canvas.exe
+5: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/c_canvas
+5: Environment variables: 
+5:  QT_QPA_PLATFORM=offscreen
+5: Test timeout computed to be: 240
+5: ********* Start testing of TestCanvas *********
+5: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+5: PASS   : TestCanvas::initTestCase()
+5: PASS   : TestCanvas::styleDefaultsStruct()
+5: PASS   : TestCanvas::compositorEmptyAndDimensions()
+5: PASS   : TestCanvas::compositorRectAndArrow()
+5: PASS   : TestCanvas::compositorOcclusionPrivacyAndRestore()
+5: PASS   : TestCanvas::compositorOcclusionMoveAndDelete()
+5: PASS   : TestCanvas::compositorOcclusionOverlapNoDoubleDistortion()
+5: PASS   : TestCanvas::compositorNormalAboveOcclusion()
+5: PASS   : TestCanvas::compositorScaledPhysicalPixels()
+5: PASS   : TestCanvas::compositorAlphaPreserved()
+5: PASS   : TestCanvas::encoderPngLosslessAndAlpha()
+5: PASS   : TestCanvas::encoderJpegWhiteBackgroundQuality95NoMetadata()
+5: PASS   : TestCanvas::encoderNamingAndExtension()
+5: PASS   : TestCanvas::encoderUniquePath()
+5: PASS   : TestCanvas::encoderWriteAtomically()
+5: PASS   : TestCanvas::serviceQuickSaveDirectoryAndUniqueNames()
+5: PASS   : TestCanvas::serviceQuickSaveJpegFormat()
+5: PASS   : TestCanvas::serviceQuickSaveDirectoryFailure()
+5: PASS   : TestCanvas::serviceSaveImageTo()
+5: PASS   : TestCanvas::serviceSaveImageAsNullImage()
+5: PASS   : TestCanvas::serviceCopyImage()
+5: PASS   : TestCanvas::outputControllerMessages()
+5: PASS   : TestCanvas::saveDirectorySelectionLogic()
+5: QWARN  : TestCanvas::saveImageAsOffscreenFallback() QFontDatabase: Cannot find font directory D:/MyData/toolchains/Qt/6.8.3/msvc2022_64/lib/fonts.
+5: Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+5: QWARN  : TestCanvas::saveImageAsOffscreenFallback() This plugin does not support propagateSizeHints()
+5: QWARN  : TestCanvas::saveImageAsOffscreenFallback() This plugin does not support propagateSizeHints()
+5: PASS   : TestCanvas::saveImageAsOffscreenFallback()
+5: QWARN  : TestCanvas::occlusionOutputRoundTrip(mosaic) QString::arg: Argument missing: "mosaic: only 1200 pixels changed" , 1200
+5: PASS   : TestCanvas::occlusionOutputRoundTrip(mosaic)
+5: QWARN  : TestCanvas::occlusionOutputRoundTrip(blur) QString::arg: Argument missing: "blur: only 1200 pixels changed" , 1200
+5: PASS   : TestCanvas::occlusionOutputRoundTrip(blur)
+5: QWARN  : TestCanvas::occlusionOutputRoundTrip(solid) QString::arg: Argument missing: "solid: only 1200 pixels changed" , 1200
+5: PASS   : TestCanvas::occlusionOutputRoundTrip(solid)
+5: QWARN  : TestCanvas::controllerSnapshotAndToolbar() QMetaObject::invokeMethod: No such method QGraphicsView::updateGeometry()
+5: PASS   : TestCanvas::controllerSnapshotAndToolbar()
+5: PASS   : TestCanvas::controllerToolbarActions()
+5: PASS   : TestCanvas::controllerShapeCreationAndUndoRedo()
+5: PASS   : TestCanvas::controllerMinSizeClickAndPersistence()
+5: PASS   : TestCanvas::controllerPointerSelectMoveResize()
+5: PASS   : TestCanvas::controllerShiftSquareAndArrowSnap()
+5: PASS   : TestCanvas::controllerNumberingAndDeletion()
+5: PASS   : TestCanvas::controllerEscapeOrder()
+5: PASS   : TestCanvas::controllerTextCreateAndUndo()
+5: PASS   : TestCanvas::controllerTextEmptyAndShiftEnter()
+5: QINFO  : TestCanvas::controllerTextOverflowAndCancel() DBG_TEXT_OVERFLOW editing= true count= 0 stEditing= true notice= �ı�����ѡ����Χ���޷��ύ���뾫�����ݻ����λ�ú��ٰ� Enter�� 
+5: PASS   : TestCanvas::controllerTextOverflowAndCancel()
+5: QWARN  : TestCanvas::controllerTextReeditAndDoubleClick() Mouse event "MouseDClick" not accepted by receiving widget
+5: PASS   : TestCanvas::controllerTextReeditAndDoubleClick()
+5: PASS   : TestCanvas::controllerTextImeCommit()
+5: PASS   : TestCanvas::controllerTextEditingSignalsAndToolbarLock()
+5: PASS   : TestCanvas::controllerOcclusionSelectionAndStyleChange()
+5: PASS   : TestCanvas::controllerStyleDefaultsAndSelectionStyle()
+5: PASS   : TestCanvas::controllerUndoLimitFifty()
+5: PASS   : TestCanvas::cleanupTestCase()
+5: Totals: 45 passed, 0 failed, 0 skipped, 0 blacklisted, 655ms
+5: ********* Finished testing of TestCanvas *********
+5/7 Test #5: tst_canvas .......................   Passed    0.72 sec
+test 6
+    Start 6: b_overlay
+
+6: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\tst_b_overlay.exe
+6: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/b_overlay
+6: Environment variables: 
+6:  QT_QPA_PLATFORM=offscreen
+6: Test timeout computed to be: 60
+6: ********* Start testing of TestOverlay *********
+6: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+6: PASS   : TestOverlay::initTestCase()
+6: PASS   : TestOverlay::geometryNormalizeClampMove()
+6: PASS   : TestOverlay::geometryResizeMinAndAspect()
+6: PASS   : TestOverlay::geometryHandlesAndHitTest()
+6: PASS   : TestOverlay::geometryPhysicalCrop()
+6: PASS   : TestOverlay::geometryToolbarPlacement()
+6: PASS   : TestOverlay::geometryMagnifierAvoidance()
+6: PASS   : TestOverlay::geometryLabelPlacement()
+6: PASS   : TestOverlay::startCaptureFailureRestoresHotkeys()
+6: PASS   : TestOverlay::startMissingDependenciesFailCleanly()
+6: PASS   : TestOverlay::startMissingOutputFailsBeforeCapture()
+6: PASS   : TestOverlay::startMonitorLookupFailure()
+6: QWARN  : TestOverlay::duplicateStartAndIdempotentCancel() QFontDatabase: Cannot find font directory D:/MyData/toolchains/Qt/6.8.3/msvc2022_64/lib/fonts.
+6: Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+6: QWARN  : TestOverlay::duplicateStartAndIdempotentCancel() This plugin does not support raise()
+6: QWARN  : TestOverlay::duplicateStartAndIdempotentCancel() This plugin does not support raise()
+6: QWARN  : TestOverlay::duplicateStartAndIdempotentCancel() This plugin does not support raise()
+6: QWARN  : TestOverlay::duplicateStartAndIdempotentCancel() This plugin does not support raise()
+6: PASS   : TestOverlay::duplicateStartAndIdempotentCancel()
+6: QWARN  : TestOverlay::selectingDragKeyboardAndEscape() This plugin does not support raise()
+6: QWARN  : TestOverlay::selectingDragKeyboardAndEscape() This plugin does not support raise()
+6: PASS   : TestOverlay::selectingDragKeyboardAndEscape()
+6: QWARN  : TestOverlay::windowCandidateClickAndEmptyClick() This plugin does not support raise()
+6: QWARN  : TestOverlay::windowCandidateClickAndEmptyClick() This plugin does not support raise()
+6: QWARN  : TestOverlay::windowCandidateClickAndEmptyClick() This plugin does not support raise()
+6: QWARN  : TestOverlay::windowCandidateClickAndEmptyClick() This plugin does not support raise()
+6: PASS   : TestOverlay::windowCandidateClickAndEmptyClick()
+6: QWARN  : TestOverlay::invalidDragShowsNonBlockingToast() This plugin does not support raise()
+6: QWARN  : TestOverlay::invalidDragShowsNonBlockingToast() This plugin does not support raise()
+6: PASS   : TestOverlay::invalidDragShowsNonBlockingToast()
+6: QWARN  : TestOverlay::outputFailureKeepsSessionAndRetryable() This plugin does not support raise()
+6: QWARN  : TestOverlay::outputFailureKeepsSessionAndRetryable() This plugin does not support raise()
+6: PASS   : TestOverlay::outputFailureKeepsSessionAndRetryable()
+6: QWARN  : TestOverlay::noOutputShortcutsBeforeSelection() This plugin does not support raise()
+6: QWARN  : TestOverlay::noOutputShortcutsBeforeSelection() This plugin does not support raise()
+6: PASS   : TestOverlay::noOutputShortcutsBeforeSelection()
+6: PASS   : TestOverlay::cleanupTestCase()
+6: Totals: 19 passed, 0 failed, 0 skipped, 0 blacklisted, 1293ms
+6: ********* Finished testing of TestOverlay *********
+6/7 Test #6: b_overlay ........................   Passed    1.40 sec
+test 7
+    Start 7: d_pin_settings
+
+7: Test command: D:\MyData\pixpin-prd\qtshot\build\bin\qtshot_tests_d.exe
+7: Working Directory: D:/MyData/pixpin-prd/qtshot/build/tests/d_pin_settings
+7: Environment variables: 
+7:  QT_QPA_PLATFORM=offscreen
+7: Test timeout computed to be: 240
+7: ********* Start testing of TestDPinSettings *********
+7: Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 11
+7: PASS   : TestDPinSettings::initTestCase()
+7: PASS   : TestDPinSettings::settingsStoreDefaults()
+7: PASS   : TestDPinSettings::settingsStorePersistAndReload()
+7: PASS   : TestDPinSettings::settingsStoreInvalidValuesKeepOld()
+7: QWARN  : TestDPinSettings::settingsStoreCorruptFileBackedUpAndDefaults() SettingsStore: corrupt settings.json (unterminated object); backed up and using defaults
+7: PASS   : TestDPinSettings::settingsStoreCorruptFileBackedUpAndDefaults()
+7: QWARN  : TestDPinSettings::settingsStoreUnsupportedSchemaBackedUpAndDefaults() SettingsStore: unsupported settings schemaVersion; backed up and using defaults
+7: PASS   : TestDPinSettings::settingsStoreUnsupportedSchemaBackedUpAndDefaults()
+7: PASS   : TestDPinSettings::settingsStoreResetKeepsHistoryAndFiles()
+7: PASS   : TestDPinSettings::settingsStoreClearHistorySignal()
+7: PASS   : TestDPinSettings::repoOpenAndCrud()
+7: PASS   : TestDPinSettings::repoCloseRestoreLifoAndReopen()
+7: PASS   : TestDPinSettings::repoHistoryLimitClampAndEviction()
+7: PASS   : TestDPinSettings::repoDestroyAndClearHistory()
+7: PASS   : TestDPinSettings::repoActiveLimitFifty()
+7: PASS   : TestDPinSettings::repoFutureSchemaIsRefusedWithoutTouchingData()
+7: PASS   : TestDPinSettings::repoMigratesUnversionedTable()
+7: QWARN  : TestDPinSettings::managerCreateCloseRestore() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCreateCloseRestore() QFontDatabase: Cannot find font directory D:/MyData/toolchains/Qt/6.8.3/msvc2022_64/lib/fonts.
+7: Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+7: QWARN  : TestDPinSettings::managerCreateCloseRestore() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCreateCloseRestore() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerCreateCloseRestore()
+7: QWARN  : TestDPinSettings::managerLockGuardsCloseAndDestroy() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerLockGuardsCloseAndDestroy() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerLockGuardsCloseAndDestroy() This plugin does not support propagateSizeHints()
+7: QWARN  : TestDPinSettings::managerLockGuardsCloseAndDestroy() This plugin does not support propagateSizeHints()
+7: QWARN  : TestDPinSettings::managerLockGuardsCloseAndDestroy() This plugin does not support propagateSizeHints()
+7: PASS   : TestDPinSettings::managerLockGuardsCloseAndDestroy()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerStartupRestoreEnabled() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerStartupRestoreEnabled()
+7: QWARN  : TestDPinSettings::managerRestoreOnStartupDisabledMovesToHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerRestoreOnStartupDisabledMovesToHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerRestoreOnStartupDisabledMovesToHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerRestoreOnStartupDisabledMovesToHistory() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerRestoreOnStartupDisabledMovesToHistory()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerHistoryLimitAndClearHistory() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerHistoryLimitAndClearHistory()
+7: QWARN  : TestDPinSettings::managerClipboardCreate() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerClipboardCreate() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerClipboardCreate()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerActiveLimitFiftyWithRollback() createPin fill_51 failed: ���ͼ�Ѵ����� 50����رջ����ٲ�����ͼ
+7: PASS   : TestDPinSettings::managerActiveLimitFiftyWithRollback()
+7: QWARN  : TestDPinSettings::managerCorruptPngSkipped() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCorruptPngSkipped() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCorruptPngSkipped() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCorruptPngSkipped() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::managerCorruptPngSkipped() This plugin does not support raise()
+7: PASS   : TestDPinSettings::managerCorruptPngSkipped()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowDisplayTransformsAndLock() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: PASS   : TestDPinSettings::windowDisplayTransformsAndLock()
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support raise()
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() This plugin does not support grabbing the keyboard
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: QWARN  : TestDPinSettings::windowOutputUsesOriginalPixels() QFont::setPointSizeF: Point size <= 0 (-0.750000), must be greater than 0
+7: PASS   : TestDPinSettings::windowOutputUsesOriginalPixels()
+7: PASS   : TestDPinSettings::windowClampKeepsVisiblePortion()
+7: PASS   : TestDPinSettings::settingsDialogSmoke()
+7: PASS   : TestDPinSettings::cleanupTestCase()
+7: Totals: 28 passed, 0 failed, 0 skipped, 0 blacklisted, 2038ms
+7: ********* Finished testing of TestDPinSettings *********
+7/7 Test #7: d_pin_settings ...................   Passed    2.11 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Label Time Summary:
+d       =   2.11 sec*proc (1 test)
+unit    =   2.11 sec*proc (1 test)
+
+Total Test time (real) =   4.47 sec
+

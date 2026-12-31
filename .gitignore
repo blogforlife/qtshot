@@ -1,0 +1,14 @@
+build*/
+dist/
+*.user
+*.log
+!docs/acceptance/*.log
+.qt/
+__pycache__/
+
+# Local test evidence, screenshots and release artifacts are not source.
+/e2e/
+/build-lead-product.cmd
+/desktop-*.png
+/QtShot_portable_*/
+/QtShot_portable_*.zip
