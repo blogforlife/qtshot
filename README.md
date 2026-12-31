@@ -3,6 +3,13 @@
 QtShot 是一个从零实现的 Windows 桌面轻量截图工具（工作名，版本 0.1.0）。它按
 [基础版 PRD](docs/product/PixPin_Basic_PRD_V1.0.md) 的基础范围实现，但不是 PixPin 的安装包、品牌或二进制。
 
+## 项目文档
+
+- **产品需求**：[基础版 PRD（Markdown）](docs/product/PixPin_Basic_PRD_V1.0.md) · [DOCX](docs/product/PixPin_Basic_PRD_V1.0.docx) · [PDF](docs/product/PixPin_Basic_PRD_V1.0.pdf)；[全量 PRD（Markdown）](docs/product/PixPin_PRD_V1.0.md) · [DOCX](docs/product/PixPin_PRD_V1.0.docx) · [PDF](docs/product/PixPin_PRD_V1.0.pdf)
+- **规划与分工**：[4-Agent 实施计划](docs/planning/QtShot_Qt_4Agent_实施计划.md) · [4-Agent 启动提示词](docs/planning/QtShot_4Agent_启动提示词.md) · [任务清单 CSV](docs/planning/QtShot_backlog.csv)
+- **技术依据**：[PixPin 3.7.4.8 技术框架分析](docs/analysis/PixPin_3.7.4.8_技术框架分析.md)
+- **验收记录**：[验收报告](docs/acceptance/lead_acceptance.md) · [最终测试日志](docs/acceptance/final-tests.log)
+
 ## 三个主流程
 
 1. **截图 → 框选/窗口选择 → 标注或遮挡 → 复制 / 保存 / 快速保存 / 贴图**
@@ -28,6 +35,7 @@ QtShot 是一个从零实现的 Windows 桌面轻量截图工具（工作名，�
 | `src/pin/`, `src/settings/` | Agent D | 贴图窗口与生命周期、设置存储与设置窗口 |
 | `src/app/` | lead | 应用入口、托盘、引导、模块接线 |
 | `tests/` | 各 Owner | 单元/组件测试 |
+| `docs/product/`, `docs/planning/`, `docs/analysis/` | lead | 产品 PRD、实施计划与任务清单、技术框架分析 |
 | `docs/acceptance/` | Agent D + lead | 验收矩阵与证据（不伪造人工门禁） |
 
 ## 本机构建与运行
